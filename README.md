@@ -78,7 +78,7 @@ The admin dashboard allows managing stocks, publishing news, and monitoring user
 ### Analytics & Insights
 - Track user behavior, stock trends, and engagement metrics for smarter business decisions.
 
-…and many more features including reusable code architecture and a modular, scalable design.
+…and many more features, including reusable code architecture and a modular, scalable design.
 
 ## 🌐 Live Demo
 
